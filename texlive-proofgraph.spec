@@ -1,9 +1,9 @@
 %global tl_name proofgraph
-%global tl_revision 79642
+%global tl_revision 79841
 
 Name:		texlive-%{tl_name}
 Epoch:		1
-Version:	1.0.1
+Version:	1.1.0
 Release:	%{tl_revision}.1
 Summary:	Dependency graphs of the results of a mathematical article
 Group:		Publishing
